@@ -8,7 +8,7 @@ This is an uplink protocol. Currently used by N-WAVE to uplink parking space dat
 
 WEIGHTLESS-P
 This is now referred to as OpenWEIGHTLESS.
-This is a full feature, secure bi-directional narrow band protocol that is available as an Open Standard candidate for global IoT communication networks. It is available to all as an open specification. This GitHub repository aims to provide information and code (in one or more languages) to assist implementation.
+This is a full feature, secure bi-directional narrow band protocol that is available as an Open Standard candidate for global IoT communication networks. It is published as an open specification. This GitHub repository aims to provide information and code (in one or more languages) to assist implementation.
 
 NB1: We encourage and the creation and experimentation of privately created OpenWEIGHTLESS stacks and hardware. 
 NB2: To ensure interoperability, connectivity into public and commercial WEIGHTLESS networks (such as WEIGJHTLESS.SPACE) will require a certification test for the device & stack plus access token.     
